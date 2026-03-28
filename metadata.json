@@ -1,0 +1,7 @@
+{
+  "name": "Ded - Kira's Voice Assistant",
+  "description": "A futuristic voice assistant that helps you learn about Kira Dedunova's professional background and skills.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
